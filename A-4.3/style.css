@@ -1,0 +1,322 @@
+@font-face {
+  font-family: fit;
+  src: url(./assets/Sansation-Regular.ttf);
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "fit";
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+  background-color: rgb(19, 21, 27);
+}
+main {
+  width: calc(100%-60px);
+  height: 100%;
+  padding: 30px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-rows: repeat(4, 1fr);
+  grid-template-areas:
+    "man app font time "
+    "man logo logo  time"
+    "goal logo logo phone"
+    "visit visit fit phone";
+  gap: 10px;
+}
+.man {
+  grid-area: man;
+  border-radius: 30px;
+  overflow: hidden;
+  position: relative;
+}
+.man-image {
+  width: 100%;
+  height: 100%;
+}
+.man-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+.compass {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+}
+.compass i {
+  font-size: 40px;
+  color: whitesmoke;
+  background-color: black;
+  border-radius: 50%;
+  padding: 10px;
+}
+.man .stats {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  z-index: 40;
+}
+.stats .row {
+  display: flex;
+  flex-direction: row;
+  background: rgba(0, 0, 0, 0.6);
+  color: whitesmoke;
+  gap: 8px;
+
+  padding: 4px 30px 4px 4px;
+  backdrop-filter: blur(5px);
+  border-radius: 12px;
+}
+.row-icon {
+  display: flex;
+  align-items: center;
+  background-color: rgb(72, 71, 71);
+  border-radius: 50%;
+  text-align: left;
+}
+.row-icon i {
+  color: yellow;
+  border-radius: 50%;
+  padding: 10px;
+}
+.goal {
+  grid-area: goal;
+  border-radius: 30px;
+  background-color: whitesmoke;
+  padding: 20px 20px 0px 20px;
+}
+.goal h1 {
+  font-size: 30px;
+}
+.sub-goal {
+  display: flex;
+  align-items: center;
+  padding-top: 20px;
+  gap: 20px;
+}
+.sub-goal .goal-1 {
+  width: 50px;
+  height: 50px;
+  color: yellow;
+
+  border-radius: 50%;
+  background: rgb(54, 54, 54);
+}
+.goal-1 h3 {
+  font-size: 30px;
+  padding: 10px;
+  font-style: italic;
+  text-align: center;
+}
+.visit {
+  grid-area: visit;
+
+  border-radius: 30px;
+  background-color: rgb(229, 169, 162);
+  overflow: hidden;
+  display: flex;
+  gap: 20px;
+}
+.visit-img {
+  width: 40%;
+  height: 80%;
+  margin: 20px;
+  overflow: hidden;
+
+  border-radius: 30px;
+  padding: 30px;
+  background: linear-gradient(to right, rgb(254, 215, 3) 90%, black 10%);
+}
+.visit-img img {
+  width: 130%;
+  margin: -50px;
+}
+.train {
+  width: 500px;
+  display: flex;
+  gap: 20px;
+  flex-direction: column;
+  padding-top: 20px;
+}
+.sub-tr {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0px 30px;
+}
+.tr-1 {
+  text-align: center;
+}
+.tr-2 img {
+  width: 42px;
+  height: 42px;
+
+  border-radius: 50%;
+  border: 2px solid pink;
+}
+.app {
+  grid-area: app;
+
+  border-radius: 30px;
+  overflow: hidden;
+  padding: 15px;
+  background-color: rgb(254, 215, 3);
+}
+.app img {
+  width: 70px;
+  display: block;
+}
+.app h1 {
+  font-size: 25px;
+  padding-top: 10px;
+}
+.app-btn {
+  display: flex;
+  padding-top: 10px;
+  justify-content: space-around;
+}
+.btn {
+  padding: 10px 20px 10px 20px;
+  background-color: black;
+  color: whitesmoke;
+  border-radius: 10px;
+  display: flex;
+  gap: 5px;
+}
+.btn i {
+  font-size: 30px;
+}
+.btn span {
+  font-size: 10px;
+}
+.btn h4 {
+  font-size: 20px;
+}
+.font {
+  grid-area: font;
+  background-color: rgb(245, 245, 245);
+  border-radius: 30px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding-top: 20px;
+  height: 100%;
+}
+.font-1 p {
+  font-size: 12px;
+  padding-left: 20px;
+}
+.font-1 h1 {
+  font-size: 25px;
+  padding-left: 20px;
+}
+.font-2 {
+  flex: 1;
+  margin-top: -140px;
+}
+.font-2 img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+}
+.logo {
+  grid-area: logo;
+
+  border-radius: 30px;
+  overflow: hidden;
+  position: relative;
+  background-color: rgb(255, 247, 227);
+}
+.logo-img img {
+  width: 100%;
+  display: block;
+  margin-top: -70px;
+}
+.fit {
+  grid-area: fit;
+  background-color: rgb(196, 181, 177);
+  border-radius: 30px;
+  overflow: hidden;
+}
+.fit img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  object-position: top;
+}
+.time {
+  grid-area: time;
+  background-color: rgb(245, 245, 245);
+  border-radius: 30px;
+}
+.time-1 {
+  display: flex;
+  gap: 15px;
+  padding: 20px;
+}
+.sub-time-1 span {
+  background-color: black;
+  padding: 5px 5px;
+}
+.sub-time-1 span:nth-child(2) {
+  background-color: rgb(254, 215, 3);
+  color: rgb(254, 215, 3);
+}
+.time-2 {
+  width: 400px;
+  margin-left: 20px;
+}
+.time-2 h1 {
+  font-size: 50px;
+  padding-top: 30px;
+}
+.time-3 {
+  width: 400px;
+  height: 120px;
+  margin: 20px;
+  background-color: rgb(229, 169, 162);
+  border-radius: 30px;
+  padding: 20px;
+  flex-direction: column;
+  display: flex;
+  gap: 50px;
+}
+.sub-time-3 {
+  display: flex;
+  gap: 8px;
+}
+.sub-time-3 i {
+  color: yellow;
+  background-color: rgb(59, 59, 59);
+  border-radius: 50%;
+  padding: 10px;
+}
+.phone {
+  grid-area: phone;
+
+  border-radius: 30px;
+  background-color: rgb(244, 187, 174);
+  overflow: hidden;
+}
+
+.phone img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  object-position: top center;
+}
